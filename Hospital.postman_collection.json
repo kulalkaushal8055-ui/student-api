@@ -1,0 +1,34 @@
+{
+  "info": {
+    "_postman_id": "eef74a2e-54de-4466-95fd-581882fede52",
+    "name": "Hospital",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47404583"
+  },
+  "item": [
+    {
+      "name": "Book Appointment",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Get Next Patient",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
